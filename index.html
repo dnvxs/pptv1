@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ef">
+  <meta name="description" content="An interactive editorial presentation exploring unemployment in the Philippines.">
+  <title>UNEMPLOYMENT — An Editorial Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#" aria-label="Unemployment home">FIELDNOTES<span> / 026</span></a>
+    <div class="top-meta"><span class="live-dot"></span> A STUDY OF THE PHILIPPINE LABOR MARKET</div>
+    <button class="about-link" id="aboutBtn">ABOUT THE PROJECT <span>↗</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-kicker"><span>INFORMATION / SOCIETY</span><span>PHILIPPINES · 2026</span></div>
+      <h1>UN<br><span class="hero-second">EMPLOY</span><span class="hero-last">MENT.</span></h1>
+      <div class="hero-bottom">
+        <p class="hero-deck">A closer look at the people, pressures, and possibilities behind unemployment.</p>
+        <div class="hero-index"><span>01—12</span><span class="index-line"></span><span>EXPLORE THE STUDY ↓</span></div>
+      </div>
+      <div class="hero-image-wrap">
+        <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1800&q=85" alt="People working together in an office">
+        <div class="hero-image-caption"><span>THE WORLD OF WORK</span><span>AN EDITORIAL PRESENTATION</span></div>
+      </div>
+    </section>
+
+    <section class="work-section" id="work">
+      <div class="section-heading">
+        <div><span class="eyebrow">THE PRESENTATION / 12 CHAPTERS</span><h2>Explore the subject<span class="period">.</span></h2></div>
+        <p>Select a frame to open its story.<br>Each image holds another part of the picture.</p>
+      </div>
+      <div class="project-grid" id="projectGrid" aria-label="Presentation chapters"></div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-top"><span>FIELDNOTES / 026</span><span>UNEMPLOYMENT IN THE PHILIPPINES</span><span>END OF OVERVIEW ↑</span></div>
+      <div class="footer-title">WORK IS MORE<br>THAN A NUMBER<span>.</span></div>
+      <div class="footer-bottom"><span>AN INTERACTIVE EDITORIAL PRESENTATION</span><span>© 2026</span></div>
+    </footer>
+  </main>
+
+  <div class="modal" id="slideModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-shell">
+      <div class="modal-top">
+        <a class="modal-brand" href="#" id="modalHome">FIELDNOTES<span> / 026</span></a>
+        <div class="modal-progress"><span id="modalCount">01 / 12</span><span class="progress-track"><i id="progressFill"></i></span></div>
+        <button class="close-modal" id="closeModal" aria-label="Close presentation">CLOSE <b>×</b></button>
+      </div>
+      <div class="modal-content" id="modalContent"></div>
+      <div class="modal-bottom">
+        <span id="modalCategory">INTRODUCTION</span>
+        <div class="modal-controls"><button id="prevSlide" aria-label="Previous slide">←</button><button id="nextSlide" aria-label="Next slide">→</button></div>
+        <span>ESC TO EXIT</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="about-modal" id="aboutModal" aria-hidden="true">
+    <div class="about-card">
+      <button class="about-close" id="aboutClose" aria-label="Close">×</button>
+      <span class="eyebrow">ABOUT THIS PROJECT</span>
+      <h2>A subject.<br>A wider picture.</h2>
+      <p>This interactive presentation examines unemployment in the Philippines: what it means, what the available figures show, why it happens, how it affects society, and how media and information can connect people to opportunities.</p>
+      <p class="about-note">Content is based on the supplied research document. Statistics are shown with their reported reference periods.</p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
